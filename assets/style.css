@@ -241,6 +241,7 @@ h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 
+img{height:auto}
 
 /* ===== Multi-page additions ===== */
 .brand .mark{width:62px;height:44px;padding:5px 7px;background:#fff;border-radius:12px;object-fit:contain;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
@@ -374,3 +375,7 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 .fb-btn .ic{color:var(--aqua)}
 .foot .brand .mark{width:70px;height:50px}
 .foot-in>div:first-child{max-width:26em}
+
+.eyebrow{line-height:1.4}
+.cta h2{margin:0 auto 30px}
+.form h3{margin-bottom:20px}
