@@ -413,3 +413,7 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 
 /* phones: less shade over the pool so the moving water is easy to see */
 @media (max-width:700px){.hero-shade{background:linear-gradient(180deg,rgba(10,31,51,.55) 0%,rgba(10,31,51,.1) 24%,rgba(10,31,51,.22) 70%,rgba(10,31,51,.45) 86%,rgba(10,31,51,.92) 100%),linear-gradient(90deg,rgba(10,31,51,.35),transparent 75%)}}
+
+/* home headline: hard left, soft dark outline on each letter */
+.hero .hero-in{width:100%;margin:0;padding-left:clamp(18px,3vw,48px);padding-right:18px;text-align:left}
+.hero h1,.hero h1 .serif,.hero .lede,.hero .eyebrow{text-shadow:-1px -1px 2px rgba(6,20,34,.75),1px -1px 2px rgba(6,20,34,.75),-1px 1px 2px rgba(6,20,34,.75),1px 1px 2px rgba(6,20,34,.75),0 3px 14px rgba(6,20,34,.55)}
