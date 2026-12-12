@@ -386,10 +386,7 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 
 /* real photos (portrait) */
 .hero-bg{object-position:50% 80%}
-.phead-bg{object-position:50% 68%}
-.cta-bg,.rep>img{object-position:50% 70%}
 .svimg img{object-position:50% 72%}
-.frame img{object-position:50% 60%}
 .grid.g-four{grid-template-columns:repeat(4,1fr);grid-auto-rows:auto}
 .grid.g-four figure{aspect-ratio:3/4}
 .grid.g-four img{position:absolute;inset:0}
@@ -407,3 +404,5 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 /* lighter hero overlay so the real photo shows */
 .hero-shade{background:linear-gradient(180deg,rgba(10,31,51,.55) 0%,rgba(10,31,51,.08) 28%,rgba(10,31,51,.38) 62%,rgba(10,31,51,.9) 100%),linear-gradient(90deg,rgba(10,31,51,.55),transparent 70%)}
 .hero .lede,.hero .eyebrow{text-shadow:0 2px 12px rgba(10,31,51,.8)}
+.more-h{margin:clamp(56px,8vw,90px) 0 24px;color:var(--navy);font-size:clamp(2rem,4vw,3rem)}
+.more-h .serif{color:var(--ocean);font-size:.84em}

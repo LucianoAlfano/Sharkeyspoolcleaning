@@ -6,6 +6,6 @@ Pages: `index.html` (home), `services.html`, `about.html`, `gallery.html`, `faq.
 Shared files live in `assets/` (`style.css`, `site.js`, logos, favicons). Photos are in `img/`.
 
 - Contact: Kevin Sharkey (CEO), 843-516-7512, sharkeyspoolcleaningllc@gmail.com
-- Photos in `img/` are Kevin's own pool photos (cropped from phone screenshots; full-size originals would be sharper on desktop).
+- `img/pool-*.webp` are Kevin's own pool photos (featured; cropped from phone screenshots). The other files in `img/` are AI-generated and used as supporting and background images.
 - Service area: Pawleys Island to North Myrtle Beach, including Garden City, Myrtle Beach, Conway and surrounding areas.
 - The estimate form opens the visitor's email/text app. A hosted form service is needed for direct submissions.
