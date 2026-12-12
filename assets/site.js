@@ -6,6 +6,7 @@
   var nav=$('#nav'),burger=$('#burger'),links=$('#links'),inner=d.body.classList.contains('inner');
   function onScroll(){
     nav.classList.toggle('solid',inner||window.scrollY>40);
+    var mb=$('.mbar');if(mb)mb.classList.toggle('show',window.scrollY>260);
     var bg=$('#heroBg');
     if(bg&&window.scrollY<window.innerHeight*1.2){bg.style.transform='translateY('+(window.scrollY*0.18)+'px)'}
   }

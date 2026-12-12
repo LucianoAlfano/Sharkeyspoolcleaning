@@ -244,8 +244,8 @@ h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
 img{height:auto}
 
 /* ===== Multi-page additions ===== */
-.brand .mark{width:62px;height:44px;padding:5px 7px;background:#fff;border-radius:12px;object-fit:contain;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
-.nav.solid .brand .mark{width:56px;height:40px}
+.brand .mark{width:76px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+.nav.solid .brand .mark{width:68px}
 .links a[aria-current="page"]{opacity:1}
 .links a[aria-current="page"]::after{width:100%!important}
 .more{margin-top:44px;text-align:center}
@@ -325,7 +325,7 @@ img{height:auto}
 .vals{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .kevin{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:#fff;border-radius:28px;padding:32px 36px;box-shadow:0 30px 60px -40px rgba(15,51,84,.6)}
 .kevin .av{width:96px;height:96px;border-radius:50%;background:#fff;border:3px solid #cfe9ef;display:grid;place-items:center}
-.kevin .av img{width:66px}
+.kevin .av img{width:72px}
 .kevin h3{font-size:2.2rem;color:var(--navy)}
 .kevin small{display:block;font:700 .72rem/1 Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ocean);margin:6px 0 8px}
 .kevin p{color:#46607a;font-size:.96rem;max-width:34em}
@@ -373,9 +373,13 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 .fb-btn{display:inline-flex;align-items:center;gap:.6em;margin-top:18px;padding:.7em 1.1em;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:700;font-size:.88rem;transition:background .2s}
 .fb-btn:hover{background:rgba(255,255,255,.2);color:#fff}
 .fb-btn .ic{color:var(--aqua)}
-.foot .brand .mark{width:70px;height:50px}
+.foot .brand .mark{width:88px;height:auto}
 .foot-in>div:first-child{max-width:26em}
 
 .eyebrow{line-height:1.4}
 .cta h2{margin:0 auto 30px}
 .form h3{margin-bottom:20px}
+
+/* mobile call bar: hidden until the page is scrolled a little */
+.mbar{transform:translateY(160%);opacity:0;visibility:hidden;transition:transform .35s ease,opacity .25s ease,visibility 0s linear .35s}
+.mbar.show{transform:none;opacity:1;visibility:visible;transition-delay:0s}
