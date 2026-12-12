@@ -21,13 +21,13 @@
       '  vec2 q=v*size;',
       '  float m=texture2D(water,v).r;',
       '  float near=mix(.4,1.,smoothstep(.53,.92,v.y));',       /* smaller waves farther away */
-      '  float dx=sin(t*2.2+q.y*.012)*14.+sin(q.y*.05+q.x*.011-t*3.1)*8.+sin(q.y*.023-q.x*.019+t*2.4)*5.;',
-      '  float dy=sin(q.x*.028+q.y*.021+t*2.)*4.;',
+      '  float dx=sin(q.y*.23+sin(q.x*.05+t*.9)*2.-t*2.6)*2.+sin(q.x*.11+q.y*.17+t*2.1)*1.2;',
+      '  float dy=sin(q.y*.19-q.x*.09-t*2.3)*1.2;',
       '  vec2 to=v+vec2(dx,dy)*near*m/size;',
       '  float ok=texture2D(water,to).r;',                      /* never pull stone into the water */
       '  vec3 c=texture2D(photo,mix(v,to,ok)).rgb;',
-      '  float light=sin(q.x*.022-t*3.4+sin(q.y*.045)*2.)*sin(q.y*.055+t*1.1);',
-      '  c+=max(light,0.)*.16*m*near;',
+      '  float light=sin(q.x*.13-t*2.4+sin(q.y*.11)*2.)*sin(q.y*.21+t*1.3+sin(q.x*.07));',
+      '  c+=max(light,0.)*.05*m*near;',
       '  gl_FragColor=vec4(c,1.);',
       '}'].join('\n');
     var pr=gl.createProgram();
@@ -67,6 +67,7 @@
     }
     if('IntersectionObserver' in window)new IntersectionObserver(function(e){onScreen=e[0].isIntersecting;update()}).observe(cv.parentNode);
     document.addEventListener('visibilitychange',update);
+    window.addEventListener('pageshow',update);                  /* restart after using Back */
     cv.addEventListener('webglcontextlost',function(){cancelAnimationFrame(raf);cv.classList.remove('on')});
     update();
   }
