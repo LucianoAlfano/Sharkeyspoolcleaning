@@ -410,3 +410,6 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 /* moving water over the home photo */
 .hero-water{opacity:0;transition:opacity .8s;pointer-events:none}
 .hero-water.on{opacity:1}
+
+/* phones: less shade over the pool so the moving water is easy to see */
+@media (max-width:700px){.hero-shade{background:linear-gradient(180deg,rgba(10,31,51,.55) 0%,rgba(10,31,51,.1) 24%,rgba(10,31,51,.22) 70%,rgba(10,31,51,.45) 86%,rgba(10,31,51,.92) 100%),linear-gradient(90deg,rgba(10,31,51,.35),transparent 75%)}}

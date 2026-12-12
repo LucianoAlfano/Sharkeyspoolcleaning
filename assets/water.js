@@ -21,13 +21,13 @@
       '  vec2 q=v*size;',
       '  float m=texture2D(water,v).r;',
       '  float near=mix(.4,1.,smoothstep(.53,.92,v.y));',       /* smaller waves farther away */
-      '  float dx=sin(t*1.5+q.y*.018)*5.+sin(q.y*.055+q.x*.011-t*2.3)*4.+sin(q.y*.023-q.x*.019+t*1.7)*3.;',
-      '  float dy=sin(q.x*.028+q.y*.021+t*1.4)*2.;',
+      '  float dx=sin(t*2.2+q.y*.012)*14.+sin(q.y*.05+q.x*.011-t*3.1)*8.+sin(q.y*.023-q.x*.019+t*2.4)*5.;',
+      '  float dy=sin(q.x*.028+q.y*.021+t*2.)*4.;',
       '  vec2 to=v+vec2(dx,dy)*near*m/size;',
       '  float ok=texture2D(water,to).r;',                      /* never pull stone into the water */
       '  vec3 c=texture2D(photo,mix(v,to,ok)).rgb;',
-      '  float light=sin(q.x*.022-t*2.+sin(q.y*.045)*2.)*sin(q.y*.06+t*.8);',
-      '  c+=max(light,0.)*.07*m*near;',
+      '  float light=sin(q.x*.022-t*3.4+sin(q.y*.045)*2.)*sin(q.y*.055+t*1.1);',
+      '  c+=max(light,0.)*.16*m*near;',
       '  gl_FragColor=vec4(c,1.);',
       '}'].join('\n');
     var pr=gl.createProgram();
