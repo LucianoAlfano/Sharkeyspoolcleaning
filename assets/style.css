@@ -406,3 +406,7 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 .hero .lede,.hero .eyebrow{text-shadow:0 2px 12px rgba(10,31,51,.8)}
 .more-h{margin:clamp(56px,8vw,90px) 0 24px;color:var(--navy);font-size:clamp(2rem,4vw,3rem)}
 .more-h .serif{color:var(--ocean);font-size:.84em}
+
+/* moving water over the home photo */
+.hero-water{opacity:0;transition:opacity .8s;pointer-events:none}
+.hero-water.on{opacity:1}
