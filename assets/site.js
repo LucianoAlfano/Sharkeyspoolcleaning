@@ -7,8 +7,6 @@
   function onScroll(){
     nav.classList.toggle('solid',inner||window.scrollY>40);
     var mb=$('.mbar');if(mb)mb.classList.toggle('show',window.scrollY>260);
-    var bg=$('#heroBg');
-    if(bg&&window.scrollY<window.innerHeight*1.2){bg.style.transform='translateY('+(window.scrollY*0.18)+'px)';var wc=$('#heroWater');if(wc)wc.style.transform=bg.style.transform}
   }
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   function closeMenu(){links.classList.remove('open');nav.classList.remove('menu');burger.setAttribute('aria-expanded','false')}
