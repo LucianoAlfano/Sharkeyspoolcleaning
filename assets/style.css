@@ -15,7 +15,6 @@ h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
 .btn-aqua{background:var(--aqua);color:var(--navy);box-shadow:0 10px 30px -10px rgba(70,200,216,.8)}
 .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(6px);background:rgba(255,255,255,.08)}
 .ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 
 .nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0;color:#fff}
@@ -409,7 +408,6 @@ details.q .a{padding:0 0 24px;color:#46607a;max-width:42em}
 
 /* moving water over the home photo */
 .hero-water{pointer-events:none}
-@media (prefers-reduced-motion:reduce){.hero-water{display:none}}
 
 /* phones: less shade over the pool so the moving water is easy to see */
 @media (max-width:700px){.hero-shade{background:linear-gradient(180deg,rgba(10,31,51,.55) 0%,rgba(10,31,51,.1) 24%,rgba(10,31,51,.22) 70%,rgba(10,31,51,.45) 86%,rgba(10,31,51,.92) 100%),linear-gradient(90deg,rgba(10,31,51,.35),transparent 75%)}}
