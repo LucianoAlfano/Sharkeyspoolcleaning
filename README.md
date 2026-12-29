@@ -2,7 +2,7 @@
 
 Multi-page static site (HTML/CSS/JS, no build step). Host the folder anywhere (GitHub Pages, Cloudflare Workers static assets, etc.).
 
-Pages: `index.html` (home), `services.html`, `about.html`, `gallery.html`, `faq.html`, `contact.html`, `404.html`.
+Pages: `index.html` (home), `services.html`, `about.html`, `gallery.html`, `faq.html`, `contact.html`, `404.html`, plus `weekly-pool-cleaning.html`, `one-time-pool-cleaning.html`, `pool-water-care.html` and `hurricane-pool-prep.html`.
 Shared files live in `assets/` (`style.css`, `site.js`, logos, favicons). Photos are in `img/`.
 
 - Contact: Kevin Sharkey (CEO), 843-516-7512, sharkeyspoolcleaningllc@gmail.com
