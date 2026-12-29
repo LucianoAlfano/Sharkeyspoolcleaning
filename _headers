@@ -1,0 +1,6 @@
+# The workers.dev address is a second copy of the site. Keep it out of search.
+https://:copy.lalfanodesign.workers.dev/*
+  X-Robots-Tag: noindex
+
+/img/*
+  Cache-Control: public, max-age=604800
